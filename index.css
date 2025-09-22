@@ -1,0 +1,14 @@
+body{
+    background-color: blueviolet;
+    color: white;
+}
+.azul{
+    background-color: rgb(35, 101, 224);
+}
+ul{
+    background-color: red;
+}
+h1{
+    text-align: center;
+    text-transform: capitalize;
+}
